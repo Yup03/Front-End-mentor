@@ -1,0 +1,19 @@
+{
+  "extensions": [
+    {
+      "name": "Extension One",
+
+      "description": "This is the first extension.",
+
+      "isActive": true
+    },
+    {
+      "name": "Extension Two",
+
+      "description": "This is the second extension.",
+
+      "license": "Apache-2.0",
+      "isActive": false
+    }
+  ]
+}
